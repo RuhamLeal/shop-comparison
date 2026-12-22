@@ -1,0 +1,20 @@
+package usecase
+
+import (
+	"project/internal/application/dto"
+	exceptions "project/internal/domain/exception"
+)
+
+type GetAllSpecificationGroups struct {
+	code string
+}
+
+func NewGetAllSpecificationGroups() *GetAllSpecificationGroups {
+	return &GetAllSpecificationGroups{
+		code: "GetAllSpecificationGroups",
+	}
+}
+
+func (u *GetAllSpecificationGroups) Execute(input dto.GetAllSpecificationGroupsInput) (*dto.GetAllSpecificationGroupsOutput, exceptions.UsecaseException) {
+	return nil, nil
+}

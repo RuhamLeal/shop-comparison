@@ -1,0 +1,31 @@
+1 Potência (W)
+
+2 Consumo (kWh)
+
+3 Capacidade (litros)
+
+4 Frecuência (MHz)
+
+5 Frecuência (GHz)
+
+6 Threads 
+
+7 TDP (W)
+
+8 USB-c
+
+9 À prova d’água
+
+10 Ruído (dB)
+
+11 Calorias (kcal)
+
+12 Largura (cm)
+
+13 Altura (cm)
+
+14 Profundidade (cm)
+
+15 Peso (kg)
+
+16 Volume (litros)
